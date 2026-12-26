@@ -1,0 +1,30 @@
+# IDE & Editor
+.idea/
+.vscode/
+.continue/
+
+# OS & Temporary files
+.tmp/
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Python caches & notebooks
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Archives & large checkpoints / weights
+*.zip
+*.weights
+*.pt
+*.pth
+*.bin
+**/results/
+
+# Large downloadable CS224N datasets (see README for official download links)
+CS224N-Study/A2-Word2Vec-Dependency-Parsing/official-starter/a2/data/en-cw.txt
+CS224N-Study/A2-Word2Vec-Dependency-Parsing/official-starter/a2/data/train.conll
+CS224N-Study/A2-Word2Vec-Dependency-Parsing/official-starter/a2/data/train.gold.conll
